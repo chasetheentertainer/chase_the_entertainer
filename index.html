@@ -204,7 +204,7 @@
   html { scroll-padding-top: 104px; }
 
   /* PACKAGE CARD (full width, under the two shows) */
-  .package-card { margin-bottom: 2px; background: var(--orange-light); position: relative; display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; align-items: center; padding: 2.5rem; }
+  .package-card { margin-top: 2px; background: var(--orange-light); position: relative; display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; align-items: center; padding: 2.5rem; }
   .package-card::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: var(--orange); }
   .package-card .show-desc { margin-bottom: 0; max-width: 620px; }
   .package-card-action { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
@@ -356,18 +356,7 @@
   <div class="shows-header">
     <span class="section-eyebrow">Shows &amp; Pricing</span>
     <h2 class="section-headline">Pick Your <em>Poison</em></h2>
-    <p style="font-size:16px; color:var(--slate); line-height:1.7;">Book the whole night, or pick one. Flat fees with no hidden costs.</p>
-  </div>
-  <div class="package-card">
-    <div class="package-card-body">
-      <p class="show-tag">Full Package</p>
-      <h3 class="show-title">Both. The Whole Night.</h3>
-      <p class="show-desc">Strolling close-up during cocktail hour, then the Event Show once everyone is seated. One booking covers the evening.</p>
-    </div>
-    <div class="package-card-action">
-      <p class="package-card-price">From <strong>$2,000</strong></p>
-      <a href="contact.html" class="btn-primary">Get a Quote</a>
-    </div>
+    <p style="font-size:16px; color:var(--slate); line-height:1.7;">Two ways to book, or combine them for the whole night. Flat fees with no hidden costs.</p>
   </div>
   <div class="shows-grid">
     <div class="show-card">
@@ -411,6 +400,17 @@
         </ul>
         <a href="contact.html" class="btn-primary">Book Close-Up</a>
       </div>
+    </div>
+  </div>
+  <div class="package-card">
+    <div class="package-card-body">
+      <p class="show-tag">Full Package</p>
+      <h3 class="show-title">Both. The Whole Night.</h3>
+      <p class="show-desc">Strolling close-up during cocktail hour, then the Event Show once everyone is seated. One booking covers the evening.</p>
+    </div>
+    <div class="package-card-action">
+      <p class="package-card-price">From <strong>$2,000</strong></p>
+      <a href="contact.html" class="btn-primary">Get a Quote</a>
     </div>
   </div>
 </section>
