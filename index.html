@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chase the Entertainer — Comedy Magic | Colorado Springs</title>
+<title>Chase the Entertainer — Comedy Magic for Corporate Events | Colorado Springs</title>
+<meta name="description" content="Clean, interactive comedy magic for corporate events, holiday parties, military formals and celebrations. Based in Colorado Springs. Events from $750.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -121,7 +122,7 @@
 
   /* WHAT YOU GET */
   .what-section { padding: 6rem 4rem; background: var(--cream); }
-  .what-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-top: 3rem; }
+  .what-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3rem; margin-top: 3rem; }
   .what-icon { width: 40px; height: 2px; background: var(--orange); margin-bottom: 1.5rem; }
   .what-title { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink); margin-bottom: 0.75rem; }
   .what-desc { font-size: 15px; line-height: 1.7; color: var(--slate); }
@@ -190,7 +191,7 @@
   .footer-links a:hover { color: var(--orange); }
   .footer-fine { font-family: 'Inter', sans-serif; font-size: 11px; color: #3a4252; letter-spacing: 0.04em; }
 
-  /* COFFEE BANNER */
+  /* ANNOUNCEMENT BANNER */
   .announce { position: fixed; top: 0; left: 0; right: 0; z-index: 101; height: 40px; display: flex; align-items: center; justify-content: center; gap: 0.75rem; padding: 0 1rem; background: var(--ink); border-bottom: 2px solid var(--orange); text-decoration: none; font-family: 'Inter', sans-serif; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cream); white-space: nowrap; overflow: hidden; transition: background 0.2s; }
   .announce:hover { background: #24243e; }
   .announce-tag { color: var(--orange); font-weight: 500; }
@@ -202,13 +203,13 @@
   .hero { margin-top: 104px; min-height: calc(100vh - 104px); }
   html { scroll-padding-top: 104px; }
 
-  /* COFFEE CARD (Pick Your Poison) */
-  .coffee-card { margin-top: 2px; background: var(--orange-light); position: relative; display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; align-items: center; padding: 2.5rem; }
-  .coffee-card::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: var(--orange); }
-  .coffee-card .show-desc { margin-bottom: 0; max-width: 620px; }
-  .coffee-card-action { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
-  .coffee-card-price { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--slate); }
-  .coffee-card-price strong { color: var(--ink); font-size: 34px; font-weight: 700; }
+  /* PACKAGE CARD (full width, under the two shows) */
+  .package-card { margin-bottom: 2px; background: var(--orange-light); position: relative; display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; align-items: center; padding: 2.5rem; }
+  .package-card::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: var(--orange); }
+  .package-card .show-desc { margin-bottom: 0; max-width: 620px; }
+  .package-card-action { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .package-card-price { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--slate); }
+  .package-card-price strong { color: var(--ink); font-size: 34px; font-weight: 700; }
 
   /* MOBILE */
   @media (max-width: 768px) {
@@ -241,26 +242,52 @@
     .email-submit { border-radius: 0 0 2px 2px; }
     .booking-cta { grid-template-columns: 1fr; padding: 4rem 1.5rem; gap: 2rem; }
     .announce-more { display: none; }
-    .coffee-card { grid-template-columns: 1fr; gap: 1.5rem; padding: 2rem 1.5rem; }
+    .package-card { grid-template-columns: 1fr; gap: 1.5rem; padding: 2rem 1.5rem; }
     footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2.5rem 1.5rem; }
     .footer-links { flex-wrap: wrap; justify-content: center; }
+  }
+
+  /* HERO PITCH */
+  .hero-pitch { font-family: 'Lora', serif; font-size: 19px; line-height: 1.55; color: var(--ink); max-width: 440px; margin-bottom: 2.5rem; }
+
+  /* PRICES */
+  .show-price { font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--slate); margin-bottom: 1.5rem; }
+  .show-price strong { color: var(--ink); font-size: 30px; font-weight: 700; }
+  .show-price span { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 400; text-transform: none; letter-spacing: 0.02em; color: var(--slate-light); margin-left: 0.4rem; }
+  .package-card .show-title { margin-bottom: 0.75rem; }
+
+  /* SIDE LINKS (festivals, coffee) */
+  .side-mentions { margin-top: 2px; background: var(--cream); padding: 1.5rem 2.5rem; display: flex; flex-wrap: wrap; gap: 1rem 3rem; }
+  .side-mention { font-family: 'Lora', serif; font-size: 15px; color: var(--slate); }
+  .side-mention a { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--orange); text-decoration: none; margin-left: 0.4rem; white-space: nowrap; }
+  .side-mention a:hover { text-decoration: underline; }
+
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+    .what-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 768px) {
+    .what-grid { grid-template-columns: 1fr; }
+    .side-mentions { padding: 1.5rem; }
   }
 </style>
 </head>
 <body>
 
-<a href="coffee.html" class="announce" aria-label="Now brewing: Coffee With a Magician">
-  <span class="announce-tag">Now Brewing</span>
-  <span class="announce-text">Coffee With a Magician<span class="announce-more">&nbsp;&nbsp;The gift that isn't another mug.</span></span>
+<a href="contact.html" class="announce" aria-label="Now booking holiday parties and Space Symposium receptions">
+  <span class="announce-tag">Now Booking</span>
+  <span class="announce-text">Holiday Parties &amp; Space Symposium Receptions<span class="announce-more">&nbsp;&nbsp;Events from $750</span></span>
   <span class="announce-arrow">&rarr;</span>
 </a>
 
 <nav>
   <a href="index.html" class="nav-logo">Chase the <span>Entertainer</span></a>
   <ul class="nav-links">
-    <li><a href="shows.html">Shows</a></li>
+    <li><a href="index.html#shows">Shows &amp; Pricing</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="malini.html">Malini</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="toolkit.html">Toolkit</a></li>
     <li><a href="contact.html" class="nav-cta" style="white-space:nowrap;">Book Now</a></li>
   </ul>
   <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
@@ -269,55 +296,50 @@
 </nav>
 
 <div class="nav-drawer" id="nav-drawer">
-  <a href="shows.html">Shows</a>
-  <a href="coffee.html">Coffee</a>
+  <a href="index.html#shows">Shows &amp; Pricing</a>
   <a href="about.html">About</a>
-  <a href="malini.html">Malini</a>
   <a href="gallery.html">Gallery</a>
-  <a href="press.html">Press</a>
+  <a href="toolkit.html">Toolkit</a>
   <a href="contact.html" class="drawer-cta">Book Now</a>
 </div>
 
 <section class="hero">
   <div class="hero-text">
-    <p class="hero-eyebrow">Comedy Magic &amp; Sleight of Hand</p>
+    <p class="hero-eyebrow">Comedy Magic &middot; Colorado Springs</p>
     <h1 class="hero-headline">Magic.<br><em>Dumb</em><br>Jokes.<br>&amp; An Orange.</h1>
-    <p class="hero-sub">It's either a comedy show with some magic, or a magic show with some issues. Audiences tend to disagree on which.</p>
+    <p class="hero-pitch">Clean, interactive comedy magic for corporate events, military formals, and celebrations.</p>
     <div class="hero-actions">
-      <a href="contact.html" class="btn-primary">Book Chase</a>
-      <a href="shows.html" class="btn-ghost">See the Shows</a>
-    </div>
-    <div class="hero-credential">
-      <strong>Pier 39 Stage &middot; Fisherman's Wharf</strong> &nbsp;&middot;&nbsp; Philly Fringe &nbsp;&middot;&nbsp; Haunted Happenings Salem &nbsp;&middot;&nbsp; Rogue Festival &nbsp;&middot;&nbsp; Suncoast Ren Faire
+      <a href="contact.html" class="btn-primary">Check Your Date</a>
+      <a href="#shows" class="btn-ghost">See Shows &amp; Pricing</a>
     </div>
   </div>
   <div class="hero-image">
-    <img src="https://pub-3d22a1f4b3c54e33a25973d448b030d1.r2.dev/chase/pier39_crowd.JPEG"
-         alt="Chase performing to a packed crowd at Pier 39, Fisherman's Wharf">
+    <img src="https://pub-3d22a1f4b3c54e33a25973d448b030d1.r2.dev/chase/philly_audience.JPEG"
+         alt="Chase performing comedy magic to a packed theatre audience in Philadelphia">
   </div>
 </section>
 
 <div class="proof-strip">
   <span class="proof-label">Performed at</span>
   <div class="proof-items">
-    <span class="proof-item">Pier 39 &middot; San Francisco</span>
+    <span class="proof-item">Peterson Space Force Base</span>
+    <span class="proof-divider">&middot;</span>
+    <span class="proof-item">Pier 39 Stage &middot; San Francisco</span>
+    <span class="proof-divider">&middot;</span>
+    <span class="proof-item">Street Magic Live &middot; Producer</span>
     <span class="proof-divider">&middot;</span>
     <span class="proof-item">Haunted Happenings &middot; Salem</span>
     <span class="proof-divider">&middot;</span>
-    <span class="proof-item">Philly Fringe Festival</span>
+    <span class="proof-item">Rogue Festival &middot; Fresno</span>
     <span class="proof-divider">&middot;</span>
-    <span class="proof-item">Rogue Festival</span>
-    <span class="proof-divider">&middot;</span>
-    <span class="proof-item">Suncoast Ren Faire</span>
-    <span class="proof-divider">&middot;</span>
-    <span class="proof-item">Pear Festival &middot; Wine Country</span>
+    <span class="proof-item">Philadelphia Fringe Festival</span>
   </div>
 </div>
 
 <section class="reel-section" id="reel">
   <div class="reel-header">
     <h2 class="section-headline">Funny Magic For<br>Real People<em>.</em></h2>
-    <p class="reel-sub">No edits. No laugh track. Just what happens when Chase shows up to your event. Sound on.</p>
+    <p class="reel-sub">Unedited footage from live shows. Sound on.</p>
   </div>
   <div class="reel-video-wrap" id="reel-video-wrap">
     <video id="reel-video" poster="https://pub-3d22a1f4b3c54e33a25973d448b030d1.r2.dev/chase-demo-reel-poster.jpg" playsinline preload="metadata">
@@ -332,29 +354,41 @@
 
 <section class="shows" id="shows">
   <div class="shows-header">
-    <span class="section-eyebrow">What He Does</span>
+    <span class="section-eyebrow">Shows &amp; Pricing</span>
     <h2 class="section-headline">Pick Your <em>Poison</em></h2>
-    <p style="font-size:16px; color:var(--slate); line-height:1.7;">Three ways in. All of them involve impossible things happening. One has a microphone, one happens inches from your face, and one comes with a latte. None of them has a rabbit.</p>
+    <p style="font-size:16px; color:var(--slate); line-height:1.7;">Book the whole night, or pick one. Flat fees with no hidden costs.</p>
+  </div>
+  <div class="package-card">
+    <div class="package-card-body">
+      <p class="show-tag">Full Package</p>
+      <h3 class="show-title">Both. The Whole Night.</h3>
+      <p class="show-desc">Strolling close-up during cocktail hour, then the Event Show once everyone is seated. One booking covers the evening.</p>
+    </div>
+    <div class="package-card-action">
+      <p class="package-card-price">From <strong>$2,000</strong></p>
+      <a href="contact.html" class="btn-primary">Get a Quote</a>
+    </div>
   </div>
   <div class="shows-grid">
     <div class="show-card">
       <div class="show-card-img-wrap">
         <img class="show-card-img show-img-stage"
-             src="https://pub-3d22a1f4b3c54e33a25973d448b030d1.r2.dev/chase/philly_audience.JPEG"
-             alt="Chase performing his comedy magic stage show to a packed theatre in Philadelphia">
+             src="https://pub-3d22a1f4b3c54e33a25973d448b030d1.r2.dev/chase/philly_stage.JPEG"
+             alt="Chase working the front row at a Philadelphia theatre show">
       </div>
       <div class="show-card-body">
-        <p class="show-tag">The Stage Show</p>
+        <p class="show-tag">The Event Show</p>
         <h3 class="show-title">The Full Thing</h3>
-        <p class="show-desc">30 to 60 minutes of comedy magic. Bold sleight of hand, sharper jokes, audience participation, and one orange with a better poker face than anyone in the room. Road-tested on actual humans at actual events.</p>
+        <p class="show-desc">A comedy magic show for your whole group, with plenty of audience participation. It closes with Malini, the mind-reading orange.</p>
+        <p class="show-price">From <strong>$1,500</strong><span>30 to 45 minutes</span></p>
         <ul class="show-fits">
-          <li>Corporate dinners &amp; holiday parties</li>
-          <li>Street festivals &amp; fringe stages</li>
+          <li>Holiday parties &amp; corporate dinners</li>
+          <li>Conference receptions</li>
+          <li>Military balls &amp; formals</li>
+          <li>Galas &amp; fundraisers</li>
           <li>Wedding receptions</li>
-          <li>Theater &amp; community events</li>
-          <li>Fundraisers &amp; galas</li>
         </ul>
-        <a href="contact.html" class="btn-primary">Inquire About This Show</a>
+        <a href="contact.html" class="btn-primary">Book the Event Show</a>
       </div>
     </div>
     <div class="show-card">
@@ -366,27 +400,44 @@
       <div class="show-card-body">
         <p class="show-tag">Close-Up / Strolling</p>
         <h3 class="show-title">Inches Away</h3>
-        <p class="show-desc">No stage. No distance. Impossible things happen in your hands, with your borrowed ring, using a card you chose. Works table to table or as a seated 30-minute set for rotating groups. Extremely low footprint. High impact.</p>
+        <p class="show-desc">Magic that happens in your guests' hands as Chase moves from table to table. No stage or sound system needed. Best while people arrive and mingle.</p>
+        <p class="show-price">From <strong>$750</strong><span>up to 2 hours</span></p>
         <ul class="show-fits">
-          <li>Cocktail hours &amp; brewery events</li>
-          <li>Corporate retreats &amp; mixers</li>
-          <li>Wedding weekends</li>
-          <li>Speakeasy &amp; VIP environments</li>
-          <li>Restaurant &amp; private dining</li>
+          <li>Cocktail hours &amp; receptions</li>
+          <li>Corporate mixers &amp; retreats</li>
+          <li>Conference hospitality suites</li>
+          <li>Rehearsal dinners</li>
+          <li>Private dining</li>
         </ul>
-        <a href="contact.html" class="btn-primary">Inquire About This Show</a>
+        <a href="contact.html" class="btn-primary">Book Close-Up</a>
       </div>
     </div>
   </div>
-  <div class="coffee-card">
-    <div class="coffee-card-body">
-      <p class="show-tag">New &middot; Coffee With a Magician</p>
-      <h3 class="show-title">Just Coffee</h3>
-      <p class="show-desc">No event required. Chase buys the coffee, you pick the café, and impossible things happen before your latte gets cold. Sold as vouchers, for you or as a gift that isn't another mug.</p>
+</section>
+
+<section class="what-section">
+  <span class="section-eyebrow">Why Planners Book Chase</span>
+  <h2 class="section-headline">What You're <em>Actually</em> Getting</h2>
+  <div class="what-grid">
+    <div class="what-item">
+      <div class="what-icon"></div>
+      <h3 class="what-title">Clean for Any Room</h3>
+      <p class="what-desc">Safe for the CEO, the colonel, and everyone's plus-one. Volunteers come out looking good.</p>
     </div>
-    <div class="coffee-card-action">
-      <p class="coffee-card-price">From <strong>$49</strong></p>
-      <a href="coffee.html" class="btn-primary">Get a Voucher</a>
+    <div class="what-item">
+      <div class="what-icon"></div>
+      <h3 class="what-title">Self-Contained</h3>
+      <p class="what-desc">Chase brings his own sound and gear, and handles setup and teardown. You provide a spot and a start time.</p>
+    </div>
+    <div class="what-item">
+      <div class="what-icon"></div>
+      <h3 class="what-title">Fits Your Schedule</h3>
+      <p class="what-desc">Chase works around dinner, speeches and awards. The show needs a clear spot at the front of the room. Strolling needs nothing.</p>
+    </div>
+    <div class="what-item">
+      <div class="what-icon"></div>
+      <h3 class="what-title">Years of Live Shows</h3>
+      <p class="what-desc">Street stages, fringe festivals, theaters and private events across the country.</p>
     </div>
   </div>
 </section>
@@ -401,34 +452,7 @@
     <div class="quote-mark">"</div>
     <p class="quote-text">Some days they like the orange more than me. I've learned to live with that.</p>
     <p class="quote-attr"><strong>Chase the Entertainer</strong> &nbsp;&middot;&nbsp; on performing</p>
-    <div class="quote-cred-list">
-      <p class="quote-cred">Years as a regular on the Pier 39 stage at Fisherman's Wharf, San Francisco</p>
-      <p class="quote-cred">Fringe festivals in California and Philadelphia</p>
-      <p class="quote-cred">Producer and host of Street Magic Live, a weekly variety show in San Francisco</p>
-      <p class="quote-cred">Available in Colorado Springs and nationally</p>
-    </div>
-  </div>
-</section>
-
-<section class="what-section">
-  <span class="section-eyebrow">How This Works</span>
-  <h2 class="section-headline">What You're <em>Actually</em> Getting</h2>
-  <div class="what-grid">
-    <div class="what-item">
-      <div class="what-icon"></div>
-      <h3 class="what-title">A Proven Act</h3>
-      <p class="what-desc">Not a hobbyist, not a party trick. Years of street stages, fringe festivals, and corporate events across the country. The kind of experience that makes people pull out their phones to show someone else what just happened.</p>
-    </div>
-    <div class="what-item">
-      <div class="what-icon"></div>
-      <h3 class="what-title">Zero Headaches</h3>
-      <p class="what-desc">Self-contained. Own sound, own gear, own setup and strike. You give Chase a spot and a time. He handles everything else. Your event coordinator will either love him or be mildly suspicious of how easy it was.</p>
-    </div>
-    <div class="what-item">
-      <div class="what-icon"></div>
-      <h3 class="what-title">A Room That Talks About It</h3>
-      <p class="what-desc">The goal isn't polite applause. The goal is the thing people mention on the drive home. Comedy and magic together do something neither can do alone: they make strangers feel like they were in on the same secret.</p>
-    </div>
+    <a href="malini.html" class="btn-ghost" style="margin-top: 2rem; align-self: flex-start; color: #a0a8b4;">Meet Malini, the orange &rarr;</a>
   </div>
 </section>
 
@@ -440,47 +464,16 @@
   </div>
   <div class="reaction-img-wrap">
     <img class="reaction-img reaction-img-right"
-         src="https://pub-3d22a1f4b3c54e33a25973d448b030d1.r2.dev/chase/philly_stage.JPEG"
-         alt="Chase working the front row at a Philadelphia theatre show">
+         src="https://pub-3d22a1f4b3c54e33a25973d448b030d1.r2.dev/chase/pier39_crowd.JPEG"
+         alt="Chase performing to a packed crowd at Pier 39, Fisherman's Wharf">
   </div>
 </div>
-
-<section class="malini-tease" id="malini">
-  <div class="malini-img-wrap">
-    <img class="malini-img"
-         src="https://pub-3d22a1f4b3c54e33a25973d448b030d1.r2.dev/malini/malini_la.JPEG"
-         alt="Malini the Mind-Reading Orange"
-         style="object-position: center 35%;">
-  </div>
-  <div class="malini-content">
-    <span class="section-eyebrow">There's also this</span>
-    <h2 class="malini-headline">Meet<br>Malini</h2>
-    <p class="malini-sub">He's an orange. He wears a turban. He knows things he shouldn't. He is the closer of the show and, frankly, the reason half the audience came back to this website.</p>
-    <a href="malini.html" class="btn-primary">Enter Malini's World</a>
-  </div>
-</section>
-
-<section class="email-section">
-  <p class="email-eyebrow">Malini's Psychic Advice Column</p>
-  <h2 class="email-headline">He Already<br>Knows Your Email</h2>
-  <p class="email-sub">Surrender it willingly and receive irregular dispatches of citrus wisdom, upcoming shows, and advice that is technically unsolicited but usually correct.</p>
-  <form class="email-form" id="index-email-form" action="https://formspree.io/f/mnjylzyj" method="POST">
-    <input type="hidden" name="_subject" value="Malini Email Signup — Chase the Entertainer">
-    <input type="text" name="_gotcha" style="display:none">
-    <input class="email-input" type="email" name="email" placeholder="your@email.com" aria-label="Your email address" required>
-    <button type="submit" class="email-submit">Submit to Malini</button>
-  </form>
-  <div class="email-success" id="index-email-success">
-    <p>He already knew you'd do that.</p>
-  </div>
-  <p class="email-fine">No spam. Just oranges. Unsubscribe whenever. Malini will know.</p>
-</section>
 
 <section class="booking-cta">
   <div class="booking-text">
     <span class="section-eyebrow">Let's Talk</span>
     <h2 class="booking-headline">Tell Chase<br>About Your<br><em>Event</em></h2>
-    <p class="booking-sub">Corporate party, street festival, wedding reception, brewery night, speakeasy, community event — if people will be there, there's probably a show in it. No pressure, no pitch. Just a conversation.</p>
+    <p class="booking-sub">Send your date and a rough headcount. You'll hear back with availability and a quote within 24 hours.</p>
   </div>
   <div class="booking-action">
     <a href="contact.html" class="btn-primary" style="font-size:14px; padding:16px 32px;">Send an Inquiry</a>
@@ -492,12 +485,11 @@
 <footer>
   <div class="footer-logo">Chase the <span>Entertainer</span></div>
   <ul class="footer-links">
-    <li><a href="shows.html">Shows</a></li>
-    <li><a href="coffee.html">Coffee</a></li>
-    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="index.html#shows">Pricing</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="malini.html">Malini</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
     <li><a href="toolkit.html">Toolkit</a></li>
+    <li><a href="malini.html">Malini</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
   <p class="footer-fine">&copy; 2026 Chase the Entertainer</p>
@@ -529,33 +521,6 @@
     video.addEventListener('ended', function () {
       video.controls = false;
       playBtn.classList.remove('is-hidden');
-    });
-  })();
-
-  (function () {
-    var form = document.getElementById('index-email-form');
-    var success = document.getElementById('index-email-success');
-    if (!form) return;
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var submitBtn = form.querySelector('.email-submit');
-      submitBtn.disabled = true;
-      fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      }).then(function (response) {
-        if (response.ok) {
-          form.style.display = 'none';
-          success.style.display = 'block';
-        } else {
-          submitBtn.disabled = false;
-          alert("Malini didn't catch that. Try again?");
-        }
-      }).catch(function () {
-        submitBtn.disabled = false;
-        alert("Malini didn't catch that. Try again?");
-      });
     });
   })();
 </script>

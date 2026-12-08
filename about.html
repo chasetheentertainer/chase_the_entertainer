@@ -31,6 +31,19 @@
   .nav-links a:hover { color: var(--ink); }
   .nav-cta { background: var(--ink) !important; color: var(--cream) !important; padding: 8px 20px; border-radius: 2px; letter-spacing: 0.1em !important; transition: background 0.2s !important; }
   .nav-cta:hover { background: var(--orange) !important; }
+  .nav-hamburger { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 32px; height: 32px; cursor: pointer; background: none; border: none; padding: 0; z-index: 110; }
+  .nav-hamburger span { display: block; width: 100%; height: 2px; background: var(--ink); border-radius: 2px; transition: transform 0.3s, opacity 0.3s; }
+  .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-hamburger.open span:nth-child(2) { opacity: 0; }
+  .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-drawer { display: none; position: fixed; top: 64px; left: 0; right: 0; background: var(--cream); border-bottom: 2px solid var(--orange); z-index: 99; padding: 1.5rem 2rem 2rem; flex-direction: column; }
+  .nav-drawer.open { display: flex; }
+  .nav-drawer a { font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate); text-decoration: none; padding: 1rem 0; border-bottom: 1px solid var(--rule); transition: color 0.2s; }
+  .nav-drawer a:hover { color: var(--orange); }
+  .nav-drawer a:last-child { border-bottom: none; }
+  .nav-drawer .drawer-cta { margin-top: 1.5rem; background: var(--ink); color: var(--cream) !important; padding: 14px 24px; border-radius: 2px; text-align: center; border-bottom: none !important; }
+  .nav-drawer .drawer-cta:hover { background: var(--orange); }
+  .nav-links a[aria-current="page"] { color: var(--ink); }
 
   /* HERO SPLIT */
   .about-hero {
@@ -335,6 +348,9 @@
     footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2.5rem 1.5rem; }
     .footer-links { flex-wrap: wrap; justify-content: center; }
   }
+  @media (max-width: 768px) {
+    .nav-hamburger { display: flex; }
+  }
 </style>
 </head>
 <body>
@@ -342,12 +358,24 @@
 <nav>
   <a href="index.html" class="nav-logo">Chase the <span>Entertainer</span></a>
   <ul class="nav-links">
-    <li><a href="shows.html">Shows</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="malini.html">Malini</a></li>
+    <li><a href="index.html#shows">Shows &amp; Pricing</a></li>
+    <li><a href="about.html" aria-current="page">About</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="toolkit.html">Toolkit</a></li>
     <li><a href="contact.html" class="nav-cta">Book Now</a></li>
   </ul>
+  <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
 </nav>
+
+<div class="nav-drawer" id="nav-drawer">
+  <a href="index.html#shows">Shows &amp; Pricing</a>
+  <a href="about.html" aria-current="page">About</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="toolkit.html">Toolkit</a>
+  <a href="contact.html" class="drawer-cta">Book Now</a>
+</div>
 
 <!-- HERO -->
 <section class="about-hero">
@@ -392,13 +420,12 @@
     <h2 class="practical-headline">Ready to<br><em>Book</em></h2>
     <ul class="practical-list">
       <li>Corporate events and holiday parties</li>
-      <li>Street festivals and fairs</li>
-      <li>Brewery and taproom nights</li>
-      <li>Speakeasies and nightlife venues</li>
+      <li>Conference receptions</li>
+      <li>Military balls and formals</li>
       <li>Weddings and private parties</li>
-      <li>Community and family events</li>
+      <li>Festivals and fairs</li>
     </ul>
-    <p class="practical-note">Based in Colorado Springs. Available regionally and nationally. Rates on request.</p>
+    <p class="practical-note">Based in Colorado Springs. Available regionally and nationally. Events from $750.</p>
   </div>
   <div class="practical-cta">
     <a href="contact.html" class="btn-primary">Get in Touch</a>
@@ -411,6 +438,10 @@
 <section class="seen-at">
   <span class="seen-at-label">Venues &amp; Festivals</span>
   <div class="seen-at-grid">
+    <div class="seen-at-item">
+      <span class="seen-at-name">Peterson Space Force Base</span>
+      <span class="seen-at-location">Colorado Springs, Colorado</span>
+    </div>
     <div class="seen-at-item">
       <span class="seen-at-name">Pier 39</span>
       <span class="seen-at-location">Fisherman's Wharf, San Francisco, California</span>
@@ -454,15 +485,25 @@
 <footer>
   <div class="footer-logo">Chase the <span>Entertainer</span></div>
   <ul class="footer-links">
-    <li><a href="shows.html">Shows</a></li>
-    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="index.html#shows">Pricing</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="malini.html">Malini</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
     <li><a href="toolkit.html">Toolkit</a></li>
+    <li><a href="malini.html">Malini</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
   <p class="footer-fine">&copy; 2026 Chase the Entertainer</p>
 </footer>
 
+<script>
+  (function () {
+    var hamburger = document.getElementById('hamburger');
+    var drawer = document.getElementById('nav-drawer');
+    hamburger.addEventListener('click', function () {
+      hamburger.classList.toggle('open');
+      drawer.classList.toggle('open');
+    });
+  })();
+</script>
 </body>
 </html>
