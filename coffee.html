@@ -192,6 +192,10 @@
     footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2.5rem 1.5rem; }
     .footer-links { flex-wrap: wrap; justify-content: center; gap: 1.25rem; }
   }
+  .nav-links a[aria-current="page"] { color: var(--ink); }
+  @media (max-width: 768px) {
+    .nav-hamburger { display: flex; }
+  }
 </style>
 </head>
 <body>
@@ -199,9 +203,10 @@
 <nav>
   <a href="index.html" class="nav-logo">Chase the <span>Entertainer</span></a>
   <ul class="nav-links">
-    <li><a href="shows.html">Shows</a></li>
+    <li><a href="index.html#shows">Shows &amp; Pricing</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="malini.html">Malini</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="toolkit.html">Toolkit</a></li>
     <li><a href="#tables" class="nav-cta">Buy a Voucher</a></li>
   </ul>
   <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
@@ -210,11 +215,10 @@
 </nav>
 
 <div class="nav-drawer" id="nav-drawer">
-  <a href="index.html">Home</a>
-  <a href="shows.html">Shows</a>
+  <a href="index.html#shows">Shows &amp; Pricing</a>
   <a href="about.html">About</a>
-  <a href="malini.html">Malini</a>
-  <a href="contact.html">Contact</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="toolkit.html">Toolkit</a>
   <a href="#tables" class="drawer-cta">Buy a Voucher</a>
 </div>
 
@@ -386,12 +390,11 @@
 <footer>
   <div class="footer-logo">Chase the <span>Entertainer</span></div>
   <ul class="footer-links">
-    <li><a href="shows.html">Shows</a></li>
-    <li><a href="coffee.html">Coffee</a></li>
-    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="index.html#shows">Pricing</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="malini.html">Malini</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
     <li><a href="toolkit.html">Toolkit</a></li>
+    <li><a href="malini.html">Malini</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
   <p class="footer-fine">&copy; 2026 Chase the Entertainer</p>
