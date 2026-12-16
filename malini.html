@@ -355,7 +355,6 @@
     <li><a href="index.html#shows">Shows &amp; Pricing</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="gallery.html">Gallery</a></li>
-    <li><a href="toolkit.html">Toolkit</a></li>
     <li><a href="contact.html" class="nav-cta">Book Now</a></li>
   </ul>
   <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
@@ -367,7 +366,6 @@
   <a href="index.html#shows">Shows &amp; Pricing</a>
   <a href="about.html">About</a>
   <a href="gallery.html">Gallery</a>
-  <a href="toolkit.html">Toolkit</a>
   <a href="contact.html" class="drawer-cta">Book Now</a>
 </div>
 
@@ -484,22 +482,6 @@
 
 </section>
 
-<section class="email-section">
-  <span class="email-eyebrow">Dispatches from the Oracle</span>
-  <h2 class="email-headline">Malini Already Knows<br>Your <em>Email</em></h2>
-  <p class="email-sub">Surrender it willingly. Receive occasional dispatches. Malini will know if you don't.</p>
-  <form class="email-form" id="malini-email-form" action="https://formspree.io/f/mnjylzyj" method="POST">
-    <input type="hidden" name="_subject" value="Malini Email Signup — Chase the Entertainer">
-    <input type="text" name="_gotcha" style="display:none">
-    <input class="email-input" type="email" name="email" placeholder="your@email.com" aria-label="Your email address" required>
-    <button type="submit" class="email-submit">Submit to Malini</button>
-  </form>
-  <div class="email-success" id="email-success">
-    <p>He already knew you'd do that.</p>
-  </div>
-  <p class="email-fine">No spam. Just oranges. Unsubscribe whenever. Malini will know.</p>
-</section>
-
 <section class="booking-section">
   <span class="booking-eyebrow">Want Malini at your event?</span>
   <p class="booking-line">If you want Malini at your event, talk to the tall one.</p>
@@ -512,41 +494,11 @@
     <li><a href="index.html#shows">Pricing</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="gallery.html">Gallery</a></li>
-    <li><a href="toolkit.html">Toolkit</a></li>
     <li><a href="malini.html">Malini</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
   <p class="footer-fine">&copy; 2026 Chase the Entertainer</p>
 </footer>
-
-<script>
-  (function () {
-    var form = document.getElementById('malini-email-form');
-    var success = document.getElementById('email-success');
-    if (!form) return;
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var submitBtn = form.querySelector('.email-submit');
-      submitBtn.disabled = true;
-      fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      }).then(function (response) {
-        if (response.ok) {
-          form.style.display = 'none';
-          success.style.display = 'block';
-        } else {
-          submitBtn.disabled = false;
-          alert("Malini didn't catch that. Try again?");
-        }
-      }).catch(function () {
-        submitBtn.disabled = false;
-        alert("Malini didn't catch that. Try again?");
-      });
-    });
-  })();
-</script>
 
 <script>
   (function () {
